@@ -1,0 +1,22 @@
+{
+  "name": "LazyAGI/LazyMind",
+  "url": "https://github.com/LazyAGI/LazyMind",
+  "summary": "AI Skill Runtime that exposes reusable knowledge, Skills, and observable workflows to Codex, with review checkpoints and editable artifacts.",
+  "codex_relation": "adjacent",
+  "category": "Cross-Agent References",
+  "tags": [
+    "codex-plugin",
+    "skill-runtime",
+    "workflow-engine"
+  ],
+  "signals": [
+    "mcp",
+    "review-checkpoints",
+    "editable-artifacts"
+  ],
+  "evidence": [
+    "The project README documents connecting Codex from Settings to let native sessions use LazyMind knowledge, Skills, and Workflows, including workflow progress, review checkpoints, and artifacts.",
+    "A public Codex presentation example shows outline and per-slide review in the LazyMind panel plus element-level edits to the generated deck."
+  ],
+  "status": "active"
+}
