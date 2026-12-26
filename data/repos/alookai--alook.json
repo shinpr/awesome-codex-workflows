@@ -1,0 +1,22 @@
+{
+  "name": "alookai/alook",
+  "url": "https://github.com/alookai/alook",
+  "summary": "Apache-2.0 multiplayer workspace where local Codex, Claude Code, OpenCode, and Gemini CLI agents collaborate with teammates in shared rooms via `@alook/daemon` with explicit `@mention` routing and workspace isolation.",
+  "codex_relation": "appendix",
+  "category": "Cross-Agent References",
+  "tags": [
+    "cross-agent",
+    "multiplayer",
+    "collaboration"
+  ],
+  "signals": [
+    "daemon",
+    "mention-routing",
+    "multi-agent"
+  ],
+  "evidence": [
+    "Connects local Codex CLI sessions alongside other coding agents into shared team channels through `@alook/daemon`.",
+    "Coordinates multi-agent handoffs and human-in-the-loop reviews with explicit `@mention` routing and per-agent local workspace execution."
+  ],
+  "status": "active"
+}
