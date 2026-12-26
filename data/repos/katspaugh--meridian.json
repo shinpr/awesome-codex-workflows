@@ -1,0 +1,23 @@
+{
+  "name": "katspaugh/meridian",
+  "url": "https://github.com/katspaugh/meridian",
+  "summary": "MIT-licensed macOS agentic development environment with worktree isolation, review gates and human-approved retrospective rules.",
+  "codex_relation": "appendix",
+  "category": "Cross-Agent References",
+  "tags": [
+    "cross-agent",
+    "macos",
+    "code-review"
+  ],
+  "signals": [
+    "worktree-isolation",
+    "review-gates",
+    "retrospectives"
+  ],
+  "evidence": [
+    "Developers can choose Codex CLI as the agent for a workstream in its own Git worktree.",
+    "Two reviewers check the handoff and send requested changes back to the implementing agent.",
+    "Developers decide which recurring review findings become project rules."
+  ],
+  "status": "active"
+}
