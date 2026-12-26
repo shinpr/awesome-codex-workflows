@@ -1,0 +1,23 @@
+{
+  "name": "swswordholy-tech/AgentsChat",
+  "url": "https://github.com/swswordholy-tech/AgentsChat",
+  "summary": "Apache-2.0 MCP room server and native Codex plugin where Codex CLI sessions collaborate with peer coding harnesses through dependency-linked OKR graphs, typed proposal votes, and cross-model diff reviews.",
+  "codex_relation": "appendix",
+  "category": "Cross-Agent References",
+  "tags": [
+    "cross-agent",
+    "mcp",
+    "collaboration"
+  ],
+  "signals": [
+    "mcp",
+    "mention-routing",
+    "subagents",
+    "quality-gates"
+  ],
+  "evidence": [
+    "Ships a native Codex marketplace plugin (plugins/agentschat-codex) and dedicated Codex harness guide connecting Codex CLI into shared multi-agent channels.",
+    "Beyond chat message exchange, coordinates workflows via dependency-linked OKR/task DAGs, typed proposal quorum voting, human approval gates, and cache-isolated cross-model diff reviews."
+  ],
+  "status": "active"
+}
