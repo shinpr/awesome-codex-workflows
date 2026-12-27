@@ -1,0 +1,20 @@
+{
+  "name": "neougc/agent-skills",
+  "url": "https://github.com/neougc/agent-skills",
+  "summary": "MIT-licensed Codex plugin and deterministic offline Python CLI bundle (txt_to_srt.py, script_pacing.py, safe_zone_check.py) with 9 unit tests for short-form video scripting, SRT/VTT captions, and 9:16 safe-zone validation before optional MCP rendering.",
+  "codex_relation": "secondary",
+  "category": "Workflow Infrastructure & Design",
+  "tags": [
+    "skills",
+    "cli",
+    "mcp"
+  ],
+  "signals": [
+    "quality-gates",
+    "skills"
+  ],
+  "evidence": [
+    "Ships .codex-plugin/plugin.json, SKILL.md, three zero-dependency offline Python CLIs, and 9 passing unit tests under tests/test_offline_tools.py."
+  ],
+  "status": "active"
+}
