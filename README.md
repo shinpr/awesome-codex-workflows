@@ -92,6 +92,7 @@ Cross-agent systems that are not Codex-first but let Codex participate directly 
 - [vostride/agent-qa](https://github.com/vostride/agent-qa) - Application-QA workflow that connects natural-language test authoring, run evidence, failure triage, and scoped debug/fix through Agent Skills, a CLI, and MCP.
 
 <!-- GENERATED:REPO-LIST:END -->
+- [yanstd888/9routerx](https://github.com/yanstd888/9routerx) - MIT-licensed single-binary Go self-hosted LLM gateway on 127.0.0.1:20128 that gives Codex, Claude Code, Cursor, Cline, and OpenCode one local OpenAI- and Anthropic-compatible endpoint with multi-provider failover and per-key daily USD budgets.
 
 ## Contributing
 
